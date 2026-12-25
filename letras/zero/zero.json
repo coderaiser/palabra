@@ -1,13 +1,11 @@
 {
     "name": "zero",
-    "version": "latest",
     "url": "https://zerolang.ai/install.sh",
     "bin": {
-        "zero": "zero"
+        "zero": "bin/zero"
     },
     "env": {
-        "ZERO_INSTALL_DIR": "{{ directorio }}/zero",
-        "ZERO_VERSION": "{{ version }}"
+        "ZEROLANG_PREFIX": "{{ directorio }}/zero"
     },
     "test": [
         "zero --version"
