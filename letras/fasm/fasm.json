@@ -1,6 +1,6 @@
 {
     "name": "fasm",
-    "version": "1.73.32",
+    "version": "1.73.35",
     "url": "https://flatassembler.net/fasm-{{ version }}.tgz",
     "bin": "fasm.x64",
     "test": "fasm {{ directorio }}/fasm/examples/elfexe/hello64.asm"
