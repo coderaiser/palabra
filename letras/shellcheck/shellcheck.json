@@ -1,6 +1,6 @@
 {
     "name": "shellcheck",
-    "version": "0.11.0",
+    "version": "0.12.0",
     "url": "https://github.com/koalaman/shellcheck/releases/download/v{{ version }}/shellcheck-v{{ version }}.{{ platform }}.{{ arch }}.tar.xz",
     "bin": "{{ name }}",
     "test": "{{ name }} --version",
