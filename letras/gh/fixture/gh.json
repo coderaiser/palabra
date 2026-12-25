@@ -6,9 +6,9 @@
     "tar xf ${XDG_CACHE_HOME:-/tmp}/gh_2.108.0_linux_arm64.tar.gz -C ~/.local/share",
     "rm ${XDG_CACHE_HOME:-/tmp}/gh_2.108.0_linux_arm64.tar.gz",
     "ln -fs ~/.local/share/gh/bin/gh ~/.local/bin/gh",
-    "[ -e ~/.local/share/gh_2.108.0_macOS_arm64 ] && rm -rf ~/.local/share/gh || true",
-    "[ -e ~/.local/share/gh_2.108.0_macOS_arm64 ] && mv -f ~/.local/share/gh_2.108.0_macOS_arm64 ~/.local/share/gh || true",
-    "[ -e ~/.local/share/gh_2.108.0_linux_arm64 ] && rm -rf ~/.local/share/gh || true",
-    "[ -e ~/.local/share/gh_2.108.0_linux_arm64 ] && mv -f ~/.local/share/gh_2.108.0_linux_arm64 ~/.local/share/gh || true",
+    "if [ -e ~/.local/share/gh_2.108.0_macOS_arm64 ]; then rm -rf ~/.local/share/gh; fi",
+    "if [ -e ~/.local/share/gh_2.108.0_macOS_arm64 ]; then mv -f ~/.local/share/gh_2.108.0_macOS_arm64 ~/.local/share/gh; fi",
+    "if [ -e ~/.local/share/gh_2.108.0_linux_arm64 ]; then rm -rf ~/.local/share/gh; fi",
+    "if [ -e ~/.local/share/gh_2.108.0_linux_arm64 ]; then mv -f ~/.local/share/gh_2.108.0_linux_arm64 ~/.local/share/gh; fi",
     "gh version"
 ]

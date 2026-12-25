@@ -6,7 +6,7 @@
     "tar xf ${XDG_CACHE_HOME:-/tmp}/shellcheck-v0.12.0.linux.aarch64.tar.xz -C ~/.local/share",
     "rm ${XDG_CACHE_HOME:-/tmp}/shellcheck-v0.12.0.linux.aarch64.tar.xz",
     "ln -fs ~/.local/share/shellcheck/shellcheck ~/.local/bin/shellcheck",
-    "[ -e ~/.local/share/shellcheck-v0.12.0 ] && rm -rf ~/.local/share/shellcheck || true",
-    "[ -e ~/.local/share/shellcheck-v0.12.0 ] && mv -f ~/.local/share/shellcheck-v0.12.0 ~/.local/share/shellcheck || true",
+    "if [ -e ~/.local/share/shellcheck-v0.12.0 ]; then rm -rf ~/.local/share/shellcheck; fi",
+    "if [ -e ~/.local/share/shellcheck-v0.12.0 ]; then mv -f ~/.local/share/shellcheck-v0.12.0 ~/.local/share/shellcheck; fi",
     "shellcheck --version"
 ]
