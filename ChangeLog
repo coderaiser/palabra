@@ -1,3 +1,27 @@
+2026.12.25, v2.30.11
+
+feature:
+- 1aee4de letras: yara: v1.25.0
+- 302fe88 letras: typos: v1.53.0
+- f72fb9a letras: task: v3.55.0
+- 417af14 letras: tape: v1.5.2
+- a929a7b letras: shellcheck: v0.12.0
+- d5a5246 letras: pgsqlite: v0.0.23
+- 0b610fd letras: oxker: v0.14.0
+- 6e0ebe4 letras: nvm: v0.42.0
+- 5a3a4f3 letras: nvim: v0.13.0
+- 4771f99 letras: kubectl: v1.38.0
+- ca87e04 letras: indra: v1.1.3
+- d337706 letras: golangci-lint: v2.16.0
+- 4605b8f letras: go: v1.27.5
+- d1c809e letras: gh: v2.108.0
+- 963be42 letras: gdu: v6.0.0
+- 33edd9a letras: fasm: v1.73.35
+- 196d157 letras: dotnet: v10.0.405
+- 9d5c994 letras: bun: v1.5.0
+- ab73c6d letras: bin: v0.30.1
+- 45f4a75 palabra: eslint-plugin-putout v32.2.0
+
 2026.11.14, v2.30.10
 
 fix:
