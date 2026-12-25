@@ -1,6 +1,6 @@
 {
     "name": "oxker",
-    "version": "0.13.4",
+    "version": "0.14.0",
     "url": "https://github.com/mrjackwills/oxker/releases/download/v{{ version }}/oxker_linux_{{ arch }}.tar.gz",
     "test": "oxker --version",
     "type": "root-archive",
